@@ -131,7 +131,9 @@ def save_img(images, filename, figsize=None):
     image_grid = make_grid(images, nrow)
     plt.figure(figsize=figsize)
     plt.axis('off')
-    plt.imshow(image_grid.permute(1, 2, 0).cpu())
+    # Clip to valid [0, 1] range for RGB display
+    image_data = image_grid.permute(1, 2, 0).cpu().clamp(0, 1)
+    plt.imshow(image_data)
     plt.savefig(filename)
     plt.close()
 

@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs
+work_dir/
+results/
+logs/
+*.log
+
+# Data
+data/
+*.npz
+
+# System
+.DS_Store
+Thumbs.db
+
+# Tensorboard
+tensorboard/
+events.out.tfevents.*
+

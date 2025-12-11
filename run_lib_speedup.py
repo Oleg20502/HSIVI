@@ -6,7 +6,7 @@ from torch.utils import tensorboard
 import numpy as np
 from torch.nn.parallel import DistributedDataParallel as DDP
 import torch.distributed as dist
-from models import ddpm_cifar, ddpm_celeba, ddpm_imagenet
+from models import ddpm_cifar, ddpm_celeba, ddpm_imagenet, ddpm_mnist
 
 import tqdm
 from models.ema import ExponentialMovingAverage
